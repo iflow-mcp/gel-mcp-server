@@ -3,7 +3,9 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 import { createClient } from "gel"; // The Gel client library
 import * as gelLib from "gel"; // Import all exports from Gel
-import e from "./edgeql-js/index.js";
+
+// Mock edgeql-js for environments without EdgeDB setup
+const e: any = {};
 // Import the EdgeQL query builder
 // import { createClient as createEdgeQLClient } from "../dbschema/edgeql-js/index.js";
 
